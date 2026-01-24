@@ -2,7 +2,6 @@
 ### Olá! Sou o Rafael Brandão!
 
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rafael-brandão-reis)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/obrandaoo)
 
 ## Tecnologias que uso no meu dia
 ### 🌐 Frontend
