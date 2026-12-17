@@ -1,5 +1,5 @@
 <!-- Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:F5B700&height=190&section=header&text=Rafael%20Brand%C3%A3o&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Dev%20full-stack%20%E2%80%A2%20Founder%20da%20Palhinha&descSize=18&descAlignY=56" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:F5B700&height=190&section=header&text=Rafael%20Brand%C3%A3o&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Dev%20full-stack%20%E2%80%A2%20Founder%20do%20Palhinha&descSize=18&descAlignY=56" />
 
 <div align="center">
 
@@ -19,7 +19,7 @@
 
 Sou o **Rafael**, desenvolvedor full-stack de Santa Rita do Sapucaí (MG). Gosto de tirar ideia do papel e transformar em **produto de verdade**: com usuário, identidade visual e modelo de negócio.
 
-Hoje divido meu tempo entre **código**, **produto** e **comercial/marketing**. Estudo na FAI e participo da **Liga Empreendedora da FAI**.
+Hoje divido meu tempo entre **código**, **produto** e **comercial/marketing**. Estudo na FAI, onde sou **cofundador da Liga Empreendedora da FAI**.
 
 ---
 
@@ -38,7 +38,7 @@ Hoje divido meu tempo entre **código**, **produto** e **comercial/marketing**. 
 
 **Stack:** React · Node.js · TypeScript · Supabase · Vercel · Mercado Pago
 
-👉 **É músico ou conhece um?** [Conheça a Palhinha](https://usepalhinha.com.br)
+👉 **É músico ou conhece um?** [Conheça o Palhinha](https://usepalhinha.com.br)
 
 </td>
 </tr>
@@ -69,7 +69,7 @@ Hoje divido meu tempo entre **código**, **produto** e **comercial/marketing**. 
 
 ## 📚 Aprendendo agora
 
-- 🐳 **DevOps:** Linux, Docker, redes e CI/CD (aplicando tudo na Palhinha)
+- 🐳 **DevOps:** Linux, Docker, redes e CI/CD (aplicando tudo no Palhinha)
 - 🔐 **Segurança web:** estudos de bug bounty em aplicações web
 - 📈 **Produto e growth:** funil de vendas, métricas e marketing orgânico
 
